@@ -1,0 +1,53 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: white;
+  overflow-x: hidden;
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.hero {
+  min-height: 100vh;
+}
+
+.section-title {
+  color: #3b82f6;
+  font-weight: bold;
+}
+.whatsapp-btn{
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #25D366;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 2rem;
+  text-decoration: none;
+  z-index: 9999;
+  box-shadow: 0 0 25px rgba(37,211,102,.5);
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover{
+  transform: scale(1.1);
+}
